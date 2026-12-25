@@ -8,8 +8,8 @@ My long-term goal is to go from using AI systems to contributing to them — so 
 
 ### Featured projects
 
-**[fontur-backend](https://github.com/SebastianVillegasVelasquez/fontur-backend)**
-A production Retrieval-Augmented Generation (RAG) system built for an institutional client, delivered through OBJ Digital. Architecture: LlamaIndex for the data layer, LangGraph for orchestration, and pgvector as the production vector store, with RAGAS and DeepEval used for retrieval/response evaluation.
+**[rag-evaluation-lab](https://github.com/SebastianVillegasVelasquez/rag-evaluation-lab)**
+A Retrieval-Augmented Generation (RAG) system that answers questions about the PostgreSQL manual, cites its sources, and measures how good its answers are. A built-in lab compares eight chunking configurations with the same 30 questions and fixed quality thresholds. Backend: FastAPI, PostgreSQL with pgvector, local embedding and reranking models, RAGAS. Frontend: React and TypeScript.
 
 **[gestion-proyectos](https://github.com/SebastianVillegasVelasquez/gestion-proyectos)**
 A full-stack project management platform ("Bitácora") built for an e-learning / IT production company, designed to handle project structures with deep, branching task hierarchies rather than flat to-do lists. Backend: FastAPI, async SQLAlchemy, Alembic, PostgreSQL. Frontend: React 19, Vite, TanStack Query, Tailwind CSS.
